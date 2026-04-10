@@ -1,0 +1,30 @@
+cat > ~/CodeBase/bankbazaar-qa-python/.gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Reports & Screenshots
+reports/
+screenshots/
+
+# Playwright
+test-results/
+playwright-report/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+*.log
+EOF

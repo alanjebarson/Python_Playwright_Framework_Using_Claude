@@ -1,0 +1,18 @@
+[tool.pytest.ini_options]
+timeout = 60
+addopts = """
+  --html=reports/html/report.html
+  --self-contained-html
+  --json-report
+  --json-report-file=reports/json/results.json
+"""
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+markers = [
+    "smoke: Critical path smoke tests",
+    "regression: Full regression tests",
+    "e2e: End-to-end journey tests",
+    "seo: SEO related test suite",
+]
